@@ -1,0 +1,127 @@
+﻿{
+    "brand":  {
+                  "name":  "Groupe SAC Bat\u0027icore",
+                  "tagline":  "L\u0027excellence de la construction au service de vos projets les plus audacieux.",
+                  "phone":  "+216 53 069 050",
+                  "whatsapp":  "21653069050",
+                  "facebook":  "https://facebook.com/",
+                  "email":  "contact@sac-baticore.tn",
+                  "zones":  "Sousse, Mahdia, Kasserine, Monastir"
+              },
+    "hero":  {
+                  "eyebrow":  "Construction, renovation et entretien general",
+                  "title":  "Des chantiers maitrises, du gros oeuvre aux finitions.",
+                  "body":  "Groupe SAC Bat\u0027icore accompagne les particuliers, promoteurs et professionnels avec une methode claire, un suivi serieux et une finition soignee.",
+                  "image":  "https://images.pexels.com/photos/29181494/pexels-photo-29181494.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1800"
+              },
+    "trust":  [
+                  "Suivi chantier organise",
+                  "Equipes polyvalentes",
+                  "Devis clair et rapide",
+                  "Respect des delais"
+              ],
+    "services":  [
+                     {
+                         "title":  "Gros oeuvre",
+                         "category":  "Structure",
+                         "image":  "https://images.pexels.com/photos/14546924/pexels-photo-14546924.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1200",
+                         "items":  [
+                                       "Baton arme : fondations, poteaux, planchers",
+                                       "Mac?onnerie : brique, enduits interieurs et exterieurs",
+                                       "Preparation et coordination des etapes structurelles"
+                                   ]
+                     },
+                     {
+                         "title":  "Second oeuvre",
+                         "category":  "Technique",
+                         "image":  "https://images.pexels.com/photos/7937304/pexels-photo-7937304.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1200",
+                         "items":  [
+                                       "Electricite residentielle et professionnelle",
+                                       "Plomberie et reseaux sanitaires",
+                                       "Chauffage central et installations techniques"
+                                   ]
+                     },
+                     {
+                         "title":  "Finitions",
+                         "category":  "Prestige",
+                         "image":  "https://images.pexels.com/photos/33685863/pexels-photo-33685863.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1200",
+                         "items":  [
+                                       "Platre et placo-platre",
+                                       "Revetements de sol et muraux",
+                                       "Peinture interieure et exterieure"
+                                   ]
+                     },
+                     {
+                         "title":  "Securite",
+                         "category":  "Protection",
+                         "image":  "https://images.pexels.com/photos/37591155/pexels-photo-37591155.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1200",
+                         "items":  [
+                                       "Installation de cameras",
+                                       "Systemes d\u0027alarme",
+                                       "Conseil et mise en place des equipements"
+                                   ]
+                     }
+                 ],
+    "projects":  [
+                     {
+                         "title":  "Salon double hauteur",
+                         "type":  "Finitions",
+                         "stage":  "Apres",
+                         "image":  "https://images.pexels.com/photos/34277650/pexels-photo-34277650.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1200",
+                         "description":  "Espace interieur lumineux avec menuiserie bois, volumes genereux et rendu premium."
+                     },
+                     {
+                         "title":  "Pose de carrelage grand format",
+                         "type":  "Revetement",
+                         "stage":  "Pendant",
+                         "image":  "https://images.pexels.com/photos/29181494/pexels-photo-29181494.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1200",
+                         "description":  "Travaux de carrelage avec preparation du support, alignement et finition propre."
+                     },
+                     {
+                         "title":  "Hall marbre et bois",
+                         "type":  "Finitions",
+                         "stage":  "Apres",
+                         "image":  "https://images.pexels.com/photos/33685863/pexels-photo-33685863.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1200",
+                         "description":  "Association de revetements effet marbre, bois et lignes sobres pour une finition haut de gamme."
+                     },
+                     {
+                         "title":  "Structure beton arme",
+                         "type":  "Gros oeuvre",
+                         "stage":  "Pendant",
+                         "image":  "https://images.pexels.com/photos/14546924/pexels-photo-14546924.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1200",
+                         "description":  "Execution structurelle avec controle des etapes cles du chantier."
+                     },
+                     {
+                         "title":  "Renovation interieure",
+                         "type":  "Second oeuvre",
+                         "stage":  "Pendant",
+                         "image":  "https://images.pexels.com/photos/36035072/pexels-photo-36035072.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1200",
+                         "description":  "Preparation technique, plafonds, murs et reseaux avant les finitions finales."
+                     },
+                     {
+                         "title":  "Installation videoprotection",
+                         "type":  "Securite",
+                         "stage":  "Apres",
+                         "image":  "https://images.pexels.com/photos/37591155/pexels-photo-37591155.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1200",
+                         "description":  "Cameras positionnees proprement pour securiser les espaces residentiels et professionnels."
+                     }
+                 ],
+    "method":  [
+                   {
+                       "title":  "Diagnostic",
+                       "text":  "Analyse du besoin, visite si necessaire et cadrage technique avant devis."
+                   },
+                   {
+                       "title":  "Planification",
+                       "text":  "Organisation des equipes, des approvisionnements et des priorites chantier."
+                   },
+                   {
+                       "title":  "Execution",
+                       "text":  "Travaux suivis avec points de controle et communication reguliere."
+                   },
+                   {
+                       "title":  "Livraison",
+                       "text":  "Finitions verifiees, chantier propre et validation avec le client."
+                   }
+               ]
+}
