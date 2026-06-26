@@ -7,7 +7,7 @@ export function Header({ content, activePath, menuOpen, setMenuOpen, navigate })
   return (
     <header className="site-header">
       <Link className="brand-lockup" href="/" navigate={navigate} aria-label="Accueil" onClick={() => setMenuOpen(false)}>
-        <img className="brand-logo" src="/sac-logo.svg" alt="" aria-hidden="true" />
+        <img className="brand-logo" src="/batispark-logo.svg" alt="" aria-hidden="true" />
         <span className="brand-text">
           <strong>{content.brand.name}</strong>
           <small>{content.brand.tagline}</small>

@@ -15,7 +15,7 @@ function Hero({ content, navigate }) {
   return (
     <section className="hero-section">
       <div className="hero-media">
-        <img src={content.hero.image} alt="Chantier realise par Groupe SAC Bat'icore" />
+        <img src={content.hero.image} alt="Chantier realise par Groupe BatiSpark" />
       </div>
       <div className="hero-overlay" />
       <div className="hero-content">

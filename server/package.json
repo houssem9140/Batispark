@@ -1,5 +1,5 @@
 {
-  "name": "@sac-baticore/server",
+  "name": "@batispark/server",
   "version": "1.0.0",
   "private": true,
   "type": "module",

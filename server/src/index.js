@@ -180,7 +180,7 @@ app.post('/api/inquiries', upload.array('photos', 6), async (req, res) => {
 });
 
 app.get('/api/health', (_req, res) => {
-  res.json({ ok: true, service: 'sac-baticore-api' });
+  res.json({ ok: true, service: 'batispark-api' });
 });
 
 try {
@@ -195,5 +195,5 @@ try {
 }
 
 app.listen(port, () => {
-  console.log(`API SAC Bat'icore prete sur http://localhost:${port}`);
+  console.log(`API BatiSpark prete sur http://localhost:${port}`);
 });

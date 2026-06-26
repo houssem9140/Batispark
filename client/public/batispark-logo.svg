@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 170" role="img" aria-labelledby="title desc">
-  <title id="title">Groupe SAC Bat'icore</title>
-  <desc id="desc">Logo SAC avec details architecturaux et texte Groupe SAC Bat'icore.</desc>
+  <title id="title">Groupe BatiSpark</title>
+  <desc id="desc">Logo BatiSpark avec details architecturaux.</desc>
   <defs>
     <linearGradient id="blue" x1="0" x2="1" y1="0" y2="1">
       <stop offset="0" stop-color="#1e6d9d"/>
@@ -24,7 +24,7 @@
     <path d="M246 128l40-84 42 84"/>
   </g>
   <g filter="url(#shadow)">
-    <text x="36" y="106" font-family="Arial Black, Impact, sans-serif" font-size="92" font-weight="900" fill="url(#blue)" letter-spacing="-6">SAC</text>
+    <text x="36" y="106" font-family="Arial Black, Impact, sans-serif" font-size="92" font-weight="900" fill="url(#blue)" letter-spacing="-6">BS</text>
     <path d="M67 58c28 0 54 16 73 41H74c-24 0-37-7-37-20 0-12 12-21 30-21z" fill="url(#steel)" opacity="0.9"/>
     <path d="M338 55h38c26 0 50 23 50 51h-88z" fill="url(#steel)" opacity="0.9"/>
     <g stroke="#17384f" stroke-width="3" fill="none">
@@ -33,6 +33,6 @@
     </g>
     <path d="M245 105V72h36v33h-11V84h-14v21z" fill="url(#steel)" stroke="#17384f" stroke-width="3"/>
   </g>
-  <text x="36" y="142" font-family="Montserrat, Arial, sans-serif" font-size="26" font-weight="900" fill="#202936" letter-spacing="2">GROUPE SAC</text>
-  <text x="294" y="142" font-family="Montserrat, Arial, sans-serif" font-size="26" font-weight="800" fill="#3a4652">BAT'ICORE</text>
+  <text x="36" y="142" font-family="Montserrat, Arial, sans-serif" font-size="24" font-weight="900" fill="#202936" letter-spacing="2">GROUPE</text>
+  <text x="202" y="142" font-family="Montserrat, Arial, sans-serif" font-size="24" font-weight="800" fill="#3a4652">BATISPARK</text>
 </svg>

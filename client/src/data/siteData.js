@@ -1,17 +1,17 @@
 export const fallbackContent = {
   brand: {
-    name: "Groupe SAC Bat'icore",
+    name: "Groupe BatiSpark",
     tagline: "L'excellence de la construction au service de vos projets les plus audacieux.",
     phone: '+216 53 069 050',
     whatsapp: '21653069050',
     facebook: 'https://www.facebook.com/profile.php?id=100063632435197',
-    email: 'contact@sac-baticore.tn',
+    email: 'contact@batispark.tn',
     zones: 'Sousse, Mahdia, Kasserine, Monastir'
   },
   hero: {
     eyebrow: 'Construction, renovation et entretien general',
     title: 'Des chantiers maitrises, du gros oeuvre aux finitions.',
-    body: "Groupe SAC Bat'icore accompagne vos projets avec une methode claire, un suivi serieux et une finition soignee.",
+    body: "Groupe BatiSpark accompagne vos projets avec une methode claire, un suivi serieux et une finition soignee.",
     image: 'https://images.pexels.com/photos/29181494/pexels-photo-29181494.jpeg?auto=compress&cs=tinysrgb&w=1800'
   },
   trust: ['Suivi chantier organise', 'Equipes polyvalentes', 'Devis clair et rapide', 'Respect des delais'],
@@ -31,27 +31,27 @@ export const navItems = [
 
 export const pageMeta = {
   '/': {
-    title: "Groupe SAC Bat'icore | Construction & renovation",
-    description: "Groupe SAC Bat'icore realise vos projets de construction, renovation et entretien general avec une execution serieuse."
+    title: "Groupe BatiSpark | Construction & renovation",
+    description: "Groupe BatiSpark realise vos projets de construction, renovation et entretien general avec une execution serieuse."
   },
   '/services': {
-    title: "Services | Groupe SAC Bat'icore",
+    title: "Services | Groupe BatiSpark",
     description: 'Gros oeuvre, second oeuvre, finitions, plomberie, electricite, chauffage central et securite.'
   },
   '/realisations': {
-    title: "Nos Realisations | Groupe SAC Bat'icore",
+    title: "Nos Realisations | Groupe BatiSpark",
     description: 'Portfolio de chantiers construction, renovation, revetement, finitions et securite.'
   },
   '/produits': {
-    title: "Produits | Groupe SAC Bat'icore",
-    description: 'Produits ajoutes depuis le dashboard Baticore, materiaux, outillage et articles chantier disponibles.'
+    title: "Produits | Groupe BatiSpark",
+    description: 'Produits ajoutes depuis le dashboard BatiSpark, materiaux, outillage et articles chantier disponibles.'
   },
   '/a-propos': {
-    title: "A propos | Groupe SAC Bat'icore",
+    title: "A propos | Groupe BatiSpark",
     description: "Methode de travail, organisation chantier, suivi qualite et zones d'intervention."
   },
   '/contact': {
-    title: "Demande de devis | Groupe SAC Bat'icore",
-    description: "Contactez Groupe SAC Bat'icore par formulaire, telephone ou WhatsApp pour demander un devis."
+    title: "Demande de devis | Groupe BatiSpark",
+    description: "Contactez Groupe BatiSpark par formulaire, telephone ou WhatsApp pour demander un devis."
   }
 };

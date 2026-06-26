@@ -38,7 +38,7 @@ export function ProductsPage({ content, navigate }) {
       <PageHero
         eyebrow="Catalogue"
         title="Produits et materiaux pour vos chantiers."
-        text="Retrouvez les produits actifs ajoutes depuis le dashboard Baticore, tries par categorie."
+        text="Retrouvez les produits actifs ajoutes depuis le dashboard BatiSpark, tries par categorie."
         image={content.hero.image}
       />
       <section className="section products-section">
@@ -166,8 +166,8 @@ function normalizeDashboardProduct(product) {
 
   return {
     id: product._id || product.id || product.sku || product.name,
-    name: product.name || 'Produit Baticore',
-    description: product.shortDescription || product.description || 'Produit disponible depuis le dashboard Baticore.',
+    name: product.name || 'Produit BatiSpark',
+    description: product.shortDescription || product.description || 'Produit disponible depuis le dashboard BatiSpark.',
     price: Number(product.price || 0),
     oldPrice: Number(product.oldPrice || 0),
     priceUnit: product.priceUnit || 'piece',
@@ -221,7 +221,7 @@ function getProductPlaceholders() {
       price: 0,
       priceUnit: 'sac',
       category: 'gros-oeuvre',
-      brand: 'Baticore',
+      brand: 'BatiSpark',
       image: PRODUCT_PLACEHOLDER_IMAGE,
       isPlaceholder: true
     },
@@ -232,7 +232,7 @@ function getProductPlaceholders() {
       price: 0,
       priceUnit: 'm2',
       category: 'carrelage',
-      brand: 'Baticore',
+      brand: 'BatiSpark',
       image: 'https://images.pexels.com/photos/6585760/pexels-photo-6585760.jpeg?auto=compress&cs=tinysrgb&w=1200',
       isPlaceholder: true
     },
@@ -243,7 +243,7 @@ function getProductPlaceholders() {
       price: 0,
       priceUnit: 'lot',
       category: 'outillage',
-      brand: 'Baticore',
+      brand: 'BatiSpark',
       image: 'https://images.pexels.com/photos/5691622/pexels-photo-5691622.jpeg?auto=compress&cs=tinysrgb&w=1200',
       isPlaceholder: true
     }

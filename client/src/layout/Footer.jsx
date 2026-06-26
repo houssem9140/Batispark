@@ -16,7 +16,7 @@ export function Footer({ content, navigate }) {
     <footer className="site-footer">
       <div className="footer-main">
         <div className="footer-brand">
-          <img src="/sac-logo.svg" alt="Logo Groupe SAC Bat'icore" />
+          <img src="/batispark-logo.svg" alt="Logo Groupe BatiSpark" />
           <strong>{content.brand.name}</strong>
           <p>{content.brand.tagline}</p>
           <a className="footer-whatsapp" href={`https://wa.me/${content.brand.whatsapp}`} target="_blank" rel="noreferrer">

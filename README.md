@@ -1,4 +1,4 @@
-# Groupe SAC Bât'icore
+# Groupe BatiSpark
 
 Site web professionnel MERN stack (MongoDB, Express, React, Node.js) pour une entreprise de construction, rénovation et entretien général en Tunisie.
 
@@ -37,7 +37,7 @@ npm run dev
 **`server/.env`** :
 ```env
 PORT=5002
-MONGO_URI=mongodb://127.0.0.1:27017/sac-baticore
+MONGO_URI=mongodb://127.0.0.1:27017/batispark
 CONTACT_EMAIL=contact@example.com
 SMTP_HOST=smtp.example.com
 SMTP_PORT=587
